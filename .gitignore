@@ -1,0 +1,50 @@
+# Environment & secrets
+.env
+.env.*
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.venv/
+venv/
+env/
+ENV/
+*.egg-info/
+.eggs/
+dist/
+build/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Generated / runtime data
+.tmp/
+*.log
+
+# Node / React
+node_modules/
+react-app/node_modules/
+react-app/dist/
+react-app/.vite/
+
+# IDE & OS
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Playwright MCP artifacts
+.playwright-mcp/
+
+# Coverage & test output
+coverage/
+htmlcov/
+.coverage
+*.cover
